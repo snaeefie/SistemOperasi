@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simulasi Spooling Printer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Simulasi Spooling Printer</h1>
+
+    <div class="printer-status">
+      <p>Status Printer: <span id="printerStatus">Idle</span></p>
+    </div>
+
+    <div class="queue-container">
+      <h2>Antrian Dokumen</h2>
+      <div id="queue"></div>
+    </div>
+
+    <div class="controls">
+      <button id="addDoc">Tambah Dokumen</button>
+      <div class="control-buttons">
+        <button id="start">Start</button>
+        <button id="pause">Pause</button>
+        <button id="reset">Reset</button>
+      </div>
+    </div>
+
+    <div class="log-container">
+      <h3>Log Aktivitas</h3>
+      <div id="log"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

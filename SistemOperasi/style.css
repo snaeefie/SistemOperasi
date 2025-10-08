@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Quicksand', sans-serif;
+  background: #def5ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: #1a1a1a;
+}
+
+.container {
+  background: linear-gradient(135deg, #cce9ff, #fff0f8, #fff8d6);
+  backdrop-filter: blur(10px);
+  border-radius: 22px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  padding: 35px 45px;
+  width: 420px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #0078d7;
+  font-weight: 600;
+}
+
+.printer-status {
+  margin-bottom: 10px;
+  color: #1e4a7b;
+}
+
+.queue-container {
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 14px;
+  padding: 12px;
+  min-height: 60px;
+  margin: 15px 0;
+  border: 1px solid #bce0ff;
+  box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.05);
+}
+
+#queue div {
+  background: linear-gradient(to right, #9ad1ff, #ffb6c1);
+  color: white;
+  padding: 7px 12px;
+  border-radius: 8px;
+  margin: 5px 0;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+#queue div.printing {
+  background: linear-gradient(to right, #4a9cff, #ffafcc);
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 12px;
+}
+
+#addDoc {
+  background: linear-gradient(to right, #4ab9ff, #7fe9e9);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  transition: all 0.2s ease;
+}
+
+#addDoc:hover {
+  transform: scale(1.05);
+  background: linear-gradient(to right, #3da7f1, #6fdedc);
+}
+
+.control-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.control-buttons button {
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid #aad6ff;
+  color: #0078d7;
+  border-radius: 10px;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.control-buttons button:hover {
+  background: linear-gradient(135deg, #e0f4ff, #fff0f8);
+  transform: scale(1.05);
+}
+
+.log-container {
+  margin-top: 22px;
+  text-align: left;
+  font-size: 13px;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 12px;
+  padding: 10px;
+  height: 120px;
+  overflow-y: auto;
+  border: 1px solid #bce0ff;
+  box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.05);
+}
